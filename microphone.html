@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>CueFlick microphone access</title>
+    <link rel="icon" href="/icons/cueflick-32.png" />
+  </head>
+  <body class="permission-page">
+    <main>
+      <img src="/icons/cueflick-128.png" width="40" height="40" alt="CueFlick" />
+      <h1>Microphone access</h1>
+      <p>Allow CueFlick to use your microphone for sessions you start. This setup briefly opens the microphone to check access and then releases it.</p>
+      <button id="allow" class="button button-primary" type="button">Allow microphone</button>
+      <p id="result" role="status"></p>
+    </main>
+    <script type="module" src="/src/sidepanel/microphone.ts"></script>
+  </body>
+</html>

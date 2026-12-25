@@ -1,0 +1,30 @@
+{
+  "name": "cueflick-extension",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build && vite build --config vite.widget.config.ts",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "typecheck": "tsc --noEmit",
+    "test:chrome": "node scripts/smoke-extension.mjs",
+    "test:widget": "node scripts/smoke-widget.mjs",
+    "test:layout": "node scripts/smoke-layout.mjs"
+  },
+  "devDependencies": {
+    "@types/chrome": "^0.0.326",
+    "@types/node": "^20.19.43",
+    "playwright-core": "^1.66.1",
+    "typescript": "^5.8.3",
+    "vite": "^6.3.5",
+    "vitest": "^4.1.12"
+  },
+  "dependencies": {
+    "@fontsource-variable/inter": "^5.3.2",
+    "@huggingface/transformers": "^4.3.2",
+    "lucide": "^1.94.0",
+    "motion": "^15.0.3"
+  }
+}

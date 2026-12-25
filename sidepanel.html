@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="en" data-theme="midnight-purple">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#171223" />
+    <title>CueFlick</title>
+    <link rel="icon" href="/icons/cueflick-32.png" />
+  </head>
+  <body>
+    <header id="session" class="session" data-status="idle" aria-label="Session controls">
+      <div class="control-strip">
+        <div id="voice-orb" class="voice-orb" aria-hidden="true">
+          <div class="orb-ticks"></div><div class="orb-orbit"></div><div class="orb-face"><div class="orb-glint"></div></div>
+          <div class="orb-wave"><i></i><i></i><i></i><i></i><i></i></div><i class="orb-pause" data-lucide="pause"></i>
+        </div>
+        <div class="header-status">
+          <span id="status-indicator" class="status-indicator" aria-hidden="true"></span>
+          <span id="status-label" role="status">Ready to start</span>
+          <time id="session-timer" class="session-timer" datetime="PT0S">00:00:00</time>
+        </div>
+        <div class="session-controls" aria-label="Recording controls">
+          <button id="start-button" class="button button-primary" type="button" aria-label="Start session" disabled><i data-lucide="play"></i><span>Start session</span></button>
+          <button id="pause-button" class="button button-primary" type="button" disabled hidden><i data-lucide="pause" class="pause-icon"></i><i data-lucide="play" class="resume-icon"></i><span>Pause</span></button>
+          <button id="end-button" class="button button-secondary" type="button" disabled hidden><i data-lucide="square"></i><span>End</span></button>
+          <button id="cancel-capture" class="button button-secondary" type="button" hidden>Cancel</button>
+          <button id="what-to-say" class="assist-button" type="button" disabled title="Connect a ChatGPT tab to use What to Say" aria-label="What to Say unavailable: connect a ChatGPT tab"><span>What to Say</span><small id="what-to-say-status">Connect ChatGPT</small></button>
+        </div>
+        <button id="settings-toggle" class="icon-button" type="button" aria-label="Open settings" aria-expanded="false" aria-controls="settings-view" title="Settings"><i data-lucide="settings-2"></i></button>
+      </div>
+      <div class="session-note"><span id="session-mode-label" class="simulation-label">Audio capture</span><span aria-hidden="true">·</span><p id="capture-note" class="simulation-note">Records your mic and meeting tab (if open)</p></div>
+      <p id="capture-message" class="capture-message" role="status" hidden></p>
+    </header>
+
+    <main id="main">
+      <div id="workspace-view" class="panel-view">
+        <div id="transcript-shell" class="transcript-shell surface">
+        <details id="transcript-panel" class="transcript-section" open>
+          <summary class="transcript-heading">
+            <span class="heading-icon"><i data-lucide="message-square-text"></i></span>
+            <span class="heading-copy"><strong>Transcript</strong><small>Stored only on this device</small></span>
+            <i class="chevron" data-lucide="chevron-down"></i>
+          </summary>
+          <div id="transcript" class="transcript" aria-live="polite" tabindex="0" aria-label="Transcript content">
+            <div class="empty-transcript"><span class="empty-icon"><i data-lucide="message-square-text"></i></span><p>Your transcript will appear here.</p><span>Start a session to capture the conversation.</span></div>
+          </div>
+        </details>
+        <button id="copy-transcript" class="copy-button" type="button" disabled><i data-lucide="copy"></i><span>Copy All</span></button>
+        <span id="copy-status" class="sr-only" role="status"></span>
+        </div>
+        <details id="meeting-context" class="context surface">
+          <summary>
+            <span class="heading-icon"><i data-lucide="notebook-pen"></i></span>
+            <span class="heading-copy"><strong>Meeting context</strong><small>Give your session a little direction</small></span>
+            <i class="chevron" data-lucide="chevron-down"></i>
+          </summary>
+          <div id="context-body" class="context-body">
+            <label for="custom-prompt">What should CueFlick know?</label>
+            <textarea id="custom-prompt" maxlength="1000" placeholder="Add the meeting goal or what you want to track."></textarea>
+            <div class="input-footer"><span id="save-state" role="status"></span><span id="character-count">0 / 1000</span></div>
+          </div>
+        </details>
+      </div>
+      <section id="settings-view" class="settings-view" aria-labelledby="settings-title" hidden>
+        <div class="settings-heading">
+          <button id="settings-back" class="icon-button" type="button" aria-label="Back to session"><i data-lucide="arrow-left"></i></button>
+          <div><h1 id="settings-title" tabindex="-1">Settings</h1><p>Customize your local workspace.</p></div>
+          <div id="settings-recording" class="settings-recording" hidden><span class="status-indicator" aria-hidden="true"></span><span>Recording</span><button id="settings-stop" class="button button-secondary" type="button">Stop</button></div>
+        </div>
+        <section class="appearance surface" aria-labelledby="appearance-title">
+          <div class="appearance-heading"><div><h2 id="appearance-title">Appearance</h2><p>A little color, just for you.</p></div><i data-lucide="palette"></i></div>
+          <fieldset id="theme-options" class="theme-options">
+            <legend class="sr-only">Choose an appearance</legend>
+            <label class="theme-choice"><input type="radio" name="theme" value="midnight-purple" checked /><span class="theme-card"><span class="theme-preview preview-midnight"><span class="preview-header"></span><span class="preview-copy"><i></i><b></b></span><span class="preview-button"></span></span><span class="theme-name">Midnight Purple</span><span class="theme-check" aria-hidden="true">✓</span></span></label>
+            <label class="theme-choice"><input type="radio" name="theme" value="porcelain" /><span class="theme-card"><span class="theme-preview preview-porcelain"><span class="preview-header"></span><span class="preview-copy"><i></i><b></b></span><span class="preview-button"></span></span><span class="theme-name">Porcelain</span><span class="theme-check" aria-hidden="true">✓</span></span></label>
+            <label class="theme-choice"><input type="radio" name="theme" value="deep-plum" /><span class="theme-card"><span class="theme-preview preview-plum"><span class="preview-header"></span><span class="preview-copy"><i></i><b></b></span><span class="preview-button"></span></span><span class="theme-name">Deep Plum</span><span class="theme-check" aria-hidden="true">✓</span></span></label>
+            <label class="theme-choice"><input type="radio" name="theme" value="sunset" /><span class="theme-card"><span class="theme-preview preview-sunset"><span class="preview-header"></span><span class="preview-copy"><i></i><b></b></span><span class="preview-button"></span></span><span class="theme-name">Sunset</span><span class="theme-check" aria-hidden="true">✓</span></span></label>
+          </fieldset>
+          <p id="appearance-status" class="appearance-status" role="status"></p>
+        </section>
+        <details id="developer-settings" class="developer-settings surface">
+          <summary>Developer settings <i class="chevron" data-lucide="chevron-down"></i></summary>
+          <div class="developer-options">
+            <label class="capture-option"><input type="checkbox" id="simulate-session" /> Simulate session</label>
+            <label class="capture-option"><input type="checkbox" id="preview-option" /> Keep a 10-second test clip in memory</label>
+            <label class="model-option" for="transcription-model">Transcription model
+              <select id="transcription-model" disabled><option value="tiny">Whisper Tiny q8 (default)</option><option value="base">Whisper Base q8</option></select>
+            </label>
+            <p id="model-status" class="model-status" role="status">Loading model preference…</p><p id="live-latency" class="model-status"></p>
+            <button id="mic-setup" type="button" class="quiet-button">Set up microphone</button>
+            <button id="chatgpt-connect" type="button" class="quiet-button">Connect existing ChatGPT tab</button>
+            <button id="chatgpt-test" type="button" class="quiet-button">Test ChatGPT Connection</button>
+            <label class="capture-option"><input type="checkbox" id="chatgpt-continuous-draft" /> Continuously update ChatGPT draft</label>
+            <p id="chatgpt-status" class="model-status" role="status">No ChatGPT tab selected.</p>
+          </div>
+          <div id="capture-sources" hidden>
+            <div id="source-microphone" class="capture-source" hidden><label for="level-microphone">Microphone</label><meter id="level-microphone" min="0" max="1" value="0"></meter><p class="source-diagnostic"></p><button class="quiet-button" type="button" data-play="microphone" hidden>Play mic test clip</button></div>
+            <div id="source-tab" class="capture-source" hidden><label for="level-tab">Meeting tab</label><meter id="level-tab" min="0" max="1" value="0"></meter><p class="source-diagnostic"></p><button class="quiet-button" type="button" data-play="tab" hidden>Play tab test clip</button></div>
+            <details class="capture-diagnostics"><summary>Audio diagnostics</summary><dl id="audio-diagnostics"></dl></details>
+          </div>
+        </details>
+      </section>
+    </main>
+    <script type="module" src="/src/sidepanel/main.ts"></script>
+  </body>
+</html>

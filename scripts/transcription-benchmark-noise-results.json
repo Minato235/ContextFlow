@@ -1,0 +1,123 @@
+{
+  "date": "2026-12-22T22:36:15.399Z",
+  "samples": [
+    {
+      "name": "American synthetic white noise 10 dB",
+      "file": "american-noise.wav",
+      "reference": "Please deploy the Kubernetes service after the meeting and check the latency."
+    }
+  ],
+  "results": [
+    {
+      "model": "tiny",
+      "device": "wasm",
+      "overlap": false,
+      "samples": [
+        {
+          "name": "American synthetic white noise 10 dB",
+          "duration": 3.7945,
+          "reference": "Please deploy the Kubernetes service after the meeting and check the latency.",
+          "text": " Please deploy the Cuban Youth Service after the meeting and check the agencies.",
+          "errors": 3,
+          "referenceWords": 12,
+          "wer": 0.25,
+          "inferenceMs": 1475.1999999999534,
+          "chunkMs": [
+            1475.1999999999534
+          ]
+        }
+      ],
+      "webgpu": true,
+      "loadMs": 782.4000000000233
+    },
+    {
+      "model": "base",
+      "device": "wasm",
+      "overlap": false,
+      "samples": [
+        {
+          "name": "American synthetic white noise 10 dB",
+          "duration": 3.7945,
+          "reference": "Please deploy the Kubernetes service after the meeting and check the latency.",
+          "text": " Please deploy the Cuba needs service after the meeting and check the agencies.",
+          "errors": 3,
+          "referenceWords": 12,
+          "wer": 0.25,
+          "inferenceMs": 3023.4000000000233,
+          "chunkMs": [
+            3023.4000000000233
+          ]
+        }
+      ],
+      "webgpu": true,
+      "loadMs": 888.5
+    },
+    {
+      "model": "small",
+      "device": "wasm",
+      "overlap": false,
+      "samples": [
+        {
+          "name": "American synthetic white noise 10 dB",
+          "duration": 3.7945,
+          "reference": "Please deploy the Kubernetes service after the meeting and check the latency.",
+          "text": " Please deploy the Kubernetes service after the meeting and check the latency.",
+          "errors": 0,
+          "referenceWords": 12,
+          "wer": 0,
+          "inferenceMs": 11488.29999999993,
+          "chunkMs": [
+            11488.29999999993
+          ]
+        }
+      ],
+      "webgpu": true,
+      "loadMs": 1452
+    },
+    {
+      "model": "tiny",
+      "device": "webgpu",
+      "overlap": false,
+      "samples": [
+        {
+          "name": "American synthetic white noise 10 dB",
+          "duration": 3.7945,
+          "reference": "Please deploy the Kubernetes service after the meeting and check the latency.",
+          "text": " Please deploy the Cuban Youth Service after the meeting and check the agencies.",
+          "errors": 3,
+          "referenceWords": 12,
+          "wer": 0.25,
+          "inferenceMs": 1664,
+          "chunkMs": [
+            1664
+          ]
+        }
+      ],
+      "webgpu": true,
+      "loadMs": 810.1999999999534
+    },
+    {
+      "model": "tiny",
+      "device": "wasm",
+      "overlap": true,
+      "samples": [
+        {
+          "name": "American synthetic white noise 10 dB",
+          "duration": 3.7945,
+          "reference": "Please deploy the Kubernetes service after the meeting and check the latency.",
+          "text": "please keep going with the cuban youth service after the meeting and check out our new visit and check the agency",
+          "errors": 12,
+          "referenceWords": 12,
+          "wer": 1,
+          "inferenceMs": 2751.9000000000233,
+          "chunkMs": [
+            1482,
+            1269.9000000000233
+          ]
+        }
+      ],
+      "webgpu": true,
+      "loadMs": 732.7999999999302
+    }
+  ]
+}

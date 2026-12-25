@@ -1,0 +1,412 @@
+{
+  "date": "2026-12-22T22:35:35.974Z",
+  "samples": [
+    {
+      "name": "American",
+      "voice": "Samantha",
+      "file": "american.wav",
+      "reference": "Please deploy the Kubernetes service after the meeting and check the latency."
+    },
+    {
+      "name": "Indian",
+      "voice": "Aman",
+      "file": "indian.wav",
+      "reference": "Please deploy the Kubernetes service after the meeting and check the latency."
+    },
+    {
+      "name": "British",
+      "voice": "Daniel",
+      "file": "british.wav",
+      "reference": "Please deploy the Kubernetes service after the meeting and check the latency."
+    },
+    {
+      "name": "Australian",
+      "voice": "Karen",
+      "file": "australian.wav",
+      "reference": "Please deploy the Kubernetes service after the meeting and check the latency."
+    },
+    {
+      "name": "Irish",
+      "voice": "Moira",
+      "file": "irish.wav",
+      "reference": "Please deploy the Kubernetes service after the meeting and check the latency."
+    }
+  ],
+  "results": [
+    {
+      "model": "tiny",
+      "device": "wasm",
+      "overlap": false,
+      "samples": [
+        {
+          "name": "American",
+          "duration": 3.7945,
+          "reference": "Please deploy the Kubernetes service after the meeting and check the latency.",
+          "text": " Please deploy the Cuban Youth Service after the meeting and check the agency.",
+          "errors": 3,
+          "referenceWords": 12,
+          "wer": 0.25,
+          "inferenceMs": 1517.4000000000233,
+          "chunkMs": [
+            1517.4000000000233
+          ]
+        },
+        {
+          "name": "Indian",
+          "duration": 4.2695625,
+          "reference": "Please deploy the Kubernetes service after the meeting and check the latency.",
+          "text": " Please deploy the Kubernetes service after the meeting and check the latency.",
+          "errors": 0,
+          "referenceWords": 12,
+          "wer": 0,
+          "inferenceMs": 1420.4000000000233,
+          "chunkMs": [
+            1420.4000000000233
+          ]
+        },
+        {
+          "name": "British",
+          "duration": 4.0170625,
+          "reference": "Please deploy the Kubernetes service after the meeting and check the latency.",
+          "text": " Please deploy the Cuban-eat-service after the meeting and check the latency.",
+          "errors": 2,
+          "referenceWords": 12,
+          "wer": 0.16666666666666666,
+          "inferenceMs": 1373.5,
+          "chunkMs": [
+            1373.5
+          ]
+        },
+        {
+          "name": "Australian",
+          "duration": 3.766875,
+          "reference": "Please deploy the Kubernetes service after the meeting and check the latency.",
+          "text": " Please deploy the Cuban needs service after the meeting and check the agency.",
+          "errors": 3,
+          "referenceWords": 12,
+          "wer": 0.25,
+          "inferenceMs": 1444.5,
+          "chunkMs": [
+            1444.5
+          ]
+        },
+        {
+          "name": "Irish",
+          "duration": 3.9046875,
+          "reference": "Please deploy the Kubernetes service after the meeting and check the latency.",
+          "text": " Please deploy the Cubanites Service after the meeting and check the agency.",
+          "errors": 2,
+          "referenceWords": 12,
+          "wer": 0.16666666666666666,
+          "inferenceMs": 1339.3000000000466,
+          "chunkMs": [
+            1339.3000000000466
+          ]
+        }
+      ],
+      "webgpu": true,
+      "loadMs": 747.7999999999302
+    },
+    {
+      "model": "base",
+      "device": "wasm",
+      "overlap": false,
+      "samples": [
+        {
+          "name": "American",
+          "duration": 3.7945,
+          "reference": "Please deploy the Kubernetes service after the meeting and check the latency.",
+          "text": " Please deploy the Quber needs service after the meeting and check the latency.",
+          "errors": 2,
+          "referenceWords": 12,
+          "wer": 0.16666666666666666,
+          "inferenceMs": 3083.4000000000233,
+          "chunkMs": [
+            3083.4000000000233
+          ]
+        },
+        {
+          "name": "Indian",
+          "duration": 4.2695625,
+          "reference": "Please deploy the Kubernetes service after the meeting and check the latency.",
+          "text": " Please deploy the Kubernetes service after the meeting and check the latency.",
+          "errors": 0,
+          "referenceWords": 12,
+          "wer": 0,
+          "inferenceMs": 2951.20000000007,
+          "chunkMs": [
+            2951.20000000007
+          ]
+        },
+        {
+          "name": "British",
+          "duration": 4.0170625,
+          "reference": "Please deploy the Kubernetes service after the meeting and check the latency.",
+          "text": " Please deploy the Cuban eats service up to the meeting and check the latency.",
+          "errors": 4,
+          "referenceWords": 12,
+          "wer": 0.3333333333333333,
+          "inferenceMs": 2907.5,
+          "chunkMs": [
+            2907.5
+          ]
+        },
+        {
+          "name": "Australian",
+          "duration": 3.766875,
+          "reference": "Please deploy the Kubernetes service after the meeting and check the latency.",
+          "text": " Please deploy the Quburneets service after the meeting and check the agency.",
+          "errors": 2,
+          "referenceWords": 12,
+          "wer": 0.16666666666666666,
+          "inferenceMs": 2927.70000000007,
+          "chunkMs": [
+            2927.70000000007
+          ]
+        },
+        {
+          "name": "Irish",
+          "duration": 3.9046875,
+          "reference": "Please deploy the Kubernetes service after the meeting and check the latency.",
+          "text": " Please deploy the Cubanese service after the meeting and check the latency.",
+          "errors": 1,
+          "referenceWords": 12,
+          "wer": 0.08333333333333333,
+          "inferenceMs": 2869.5,
+          "chunkMs": [
+            2869.5
+          ]
+        }
+      ],
+      "webgpu": true,
+      "loadMs": 902.6999999999534
+    },
+    {
+      "model": "small",
+      "device": "wasm",
+      "overlap": false,
+      "samples": [
+        {
+          "name": "American",
+          "duration": 3.7945,
+          "reference": "Please deploy the Kubernetes service after the meeting and check the latency.",
+          "text": " Please deploy the Kubernetes service after the meeting and check the latency.",
+          "errors": 0,
+          "referenceWords": 12,
+          "wer": 0,
+          "inferenceMs": 11700.300000000047,
+          "chunkMs": [
+            11700.300000000047
+          ]
+        },
+        {
+          "name": "Indian",
+          "duration": 4.2695625,
+          "reference": "Please deploy the Kubernetes service after the meeting and check the latency.",
+          "text": " Please deploy the Kubernetes service after the meeting and check the latency.",
+          "errors": 0,
+          "referenceWords": 12,
+          "wer": 0,
+          "inferenceMs": 11261.900000000023,
+          "chunkMs": [
+            11261.900000000023
+          ]
+        },
+        {
+          "name": "British",
+          "duration": 4.0170625,
+          "reference": "Please deploy the Kubernetes service after the meeting and check the latency.",
+          "text": " Please deploy the Kubernetes service off to the meeting and check the latency.",
+          "errors": 2,
+          "referenceWords": 12,
+          "wer": 0.16666666666666666,
+          "inferenceMs": 10864.699999999953,
+          "chunkMs": [
+            10864.699999999953
+          ]
+        },
+        {
+          "name": "Australian",
+          "duration": 3.766875,
+          "reference": "Please deploy the Kubernetes service after the meeting and check the latency.",
+          "text": " Please deploy the Kubernetes service after the meeting and check the latency.",
+          "errors": 0,
+          "referenceWords": 12,
+          "wer": 0,
+          "inferenceMs": 11444.70000000007,
+          "chunkMs": [
+            11444.70000000007
+          ]
+        },
+        {
+          "name": "Irish",
+          "duration": 3.9046875,
+          "reference": "Please deploy the Kubernetes service after the meeting and check the latency.",
+          "text": " Please deploy the Kubernetes service after the meeting and check the latency.",
+          "errors": 0,
+          "referenceWords": 12,
+          "wer": 0,
+          "inferenceMs": 10664.79999999993,
+          "chunkMs": [
+            10664.79999999993
+          ]
+        }
+      ],
+      "webgpu": true,
+      "loadMs": 1414.0999999999767
+    },
+    {
+      "model": "tiny",
+      "device": "webgpu",
+      "overlap": false,
+      "samples": [
+        {
+          "name": "American",
+          "duration": 3.7945,
+          "reference": "Please deploy the Kubernetes service after the meeting and check the latency.",
+          "text": " Please deploy the Cubanite Service after the meeting and check the agency.",
+          "errors": 2,
+          "referenceWords": 12,
+          "wer": 0.16666666666666666,
+          "inferenceMs": 2161.29999999993,
+          "chunkMs": [
+            2161.29999999993
+          ]
+        },
+        {
+          "name": "Indian",
+          "duration": 4.2695625,
+          "reference": "Please deploy the Kubernetes service after the meeting and check the latency.",
+          "text": " Please deploy the Kubernetes service after the meeting and check the latency.",
+          "errors": 0,
+          "referenceWords": 12,
+          "wer": 0,
+          "inferenceMs": 1533.8000000000466,
+          "chunkMs": [
+            1533.8000000000466
+          ]
+        },
+        {
+          "name": "British",
+          "duration": 4.0170625,
+          "reference": "Please deploy the Kubernetes service after the meeting and check the latency.",
+          "text": " Please deploy the Cuban-eat-service after the meeting and check the latency.",
+          "errors": 2,
+          "referenceWords": 12,
+          "wer": 0.16666666666666666,
+          "inferenceMs": 1491.1000000000931,
+          "chunkMs": [
+            1491.1000000000931
+          ]
+        },
+        {
+          "name": "Australian",
+          "duration": 3.766875,
+          "reference": "Please deploy the Kubernetes service after the meeting and check the latency.",
+          "text": " Please deploy the Cuban needs service after the meeting and check the agency.",
+          "errors": 3,
+          "referenceWords": 12,
+          "wer": 0.25,
+          "inferenceMs": 1391.9000000000233,
+          "chunkMs": [
+            1391.9000000000233
+          ]
+        },
+        {
+          "name": "Irish",
+          "duration": 3.9046875,
+          "reference": "Please deploy the Kubernetes service after the meeting and check the latency.",
+          "text": " Please deploy the Cubanites Service after the meeting and check the latency.",
+          "errors": 1,
+          "referenceWords": 12,
+          "wer": 0.08333333333333333,
+          "inferenceMs": 1381.9000000000233,
+          "chunkMs": [
+            1381.9000000000233
+          ]
+        }
+      ],
+      "webgpu": true,
+      "loadMs": 806.3999999999069
+    },
+    {
+      "model": "tiny",
+      "device": "wasm",
+      "overlap": true,
+      "samples": [
+        {
+          "name": "American",
+          "duration": 3.7945,
+          "reference": "Please deploy the Kubernetes service after the meeting and check the latency.",
+          "text": "please deploy the cuban eat service after the meeting and check the agency",
+          "errors": 3,
+          "referenceWords": 12,
+          "wer": 0.25,
+          "inferenceMs": 2695.8000000000466,
+          "chunkMs": [
+            1433.8000000000466,
+            1262
+          ]
+        },
+        {
+          "name": "Indian",
+          "duration": 4.2695625,
+          "reference": "Please deploy the Kubernetes service after the meeting and check the latency.",
+          "text": "please deploy the kubernetes service after the meeting and check the latency",
+          "errors": 0,
+          "referenceWords": 12,
+          "wer": 0,
+          "inferenceMs": 2615.9000000000233,
+          "chunkMs": [
+            1352.7999999999302,
+            1263.1000000000931
+          ]
+        },
+        {
+          "name": "British",
+          "duration": 4.0170625,
+          "reference": "Please deploy the Kubernetes service after the meeting and check the latency.",
+          "text": "please deploy the cuban eat service after the meeting and ship heating and check the latency",
+          "errors": 5,
+          "referenceWords": 12,
+          "wer": 0.4166666666666667,
+          "inferenceMs": 2579.9000000000233,
+          "chunkMs": [
+            1321.5999999999767,
+            1258.3000000000466
+          ]
+        },
+        {
+          "name": "Australian",
+          "duration": 3.766875,
+          "reference": "Please deploy the Kubernetes service after the meeting and check the latency.",
+          "text": "please deploy the cuban kneeze service after the meeting and check the agency",
+          "errors": 3,
+          "referenceWords": 12,
+          "wer": 0.25,
+          "inferenceMs": 2632.8000000000466,
+          "chunkMs": [
+            1329.5,
+            1303.3000000000466
+          ]
+        },
+        {
+          "name": "Irish",
+          "duration": 3.9046875,
+          "reference": "Please deploy the Kubernetes service after the meeting and check the latency.",
+          "text": "please deploy the cuban needs service after the meeting and check the agency",
+          "errors": 3,
+          "referenceWords": 12,
+          "wer": 0.25,
+          "inferenceMs": 2582.5,
+          "chunkMs": [
+            1318,
+            1264.5
+          ]
+        }
+      ],
+      "webgpu": true,
+      "loadMs": 726.2000000000698
+    }
+  ]
+}
